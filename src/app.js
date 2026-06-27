@@ -128,35 +128,38 @@ async function renderReader(index, position = 0) {
   main.innerHTML = `
     <article class="reader" aria-label="Pagina di lettura">
       <div class="reader-toolbar">
-        <div class="reader-actions">
-          <button type="button" data-prev ${currentChapter === 0 ? "disabled" : ""}>Precedente</button>
-          <button type="button" data-next ${currentChapter === toc.length - 1 ? "disabled" : ""}>Successivo</button>
-          <button type="button" data-route="toc">Indice</button>
-          <button type="button" data-route="home">Copertina</button>
-        </div>
-        <div class="settings" aria-label="Preferenze di lettura">
-          <label>Testo
-            <select data-pref="fontSize">
-              <option value="1.05">Piccolo</option>
-              <option value="1.18">Medio</option>
-              <option value="1.32">Grande</option>
-              <option value="1.48">Molto grande</option>
-            </select>
-          </label>
-          <label>Interlinea
-            <select data-pref="lineHeight">
-              <option value="1.55">Compatta</option>
-              <option value="1.78">Comoda</option>
-              <option value="2">Ampia</option>
-            </select>
-          </label>
-          <label>Colonna
-            <select data-pref="measure">
-              <option value="58">Stretta</option>
-              <option value="68">Media</option>
-              <option value="78">Larga</option>
-            </select>
-          </label>
+        <button class="tools-toggle" type="button" data-tools-toggle aria-expanded="false" aria-controls="readerTools">☰ Strumenti</button>
+        <div class="reader-tools" id="readerTools">
+          <div class="reader-actions">
+            <button type="button" data-prev ${currentChapter === 0 ? "disabled" : ""}>Precedente</button>
+            <button type="button" data-next ${currentChapter === toc.length - 1 ? "disabled" : ""}>Successivo</button>
+            <button type="button" data-route="toc">Indice</button>
+            <button type="button" data-route="home">Copertina</button>
+          </div>
+          <div class="settings" aria-label="Preferenze di lettura">
+            <label>Testo
+              <select data-pref="fontSize">
+                <option value="1.05">Piccolo</option>
+                <option value="1.18">Medio</option>
+                <option value="1.32">Grande</option>
+                <option value="1.48">Molto grande</option>
+              </select>
+            </label>
+            <label>Interlinea
+              <select data-pref="lineHeight">
+                <option value="1.55">Compatta</option>
+                <option value="1.78">Comoda</option>
+                <option value="2">Ampia</option>
+              </select>
+            </label>
+            <label class="measure-setting">Colonna
+              <select data-pref="measure">
+                <option value="58">Stretta</option>
+                <option value="68">Media</option>
+                <option value="78">Larga</option>
+              </select>
+            </label>
+          </div>
         </div>
       </div>
       <div class="book-content" id="readerContent">
@@ -178,6 +181,21 @@ async function renderReader(index, position = 0) {
     updateProgress();
   });
   saveBookmark();
+}
+
+function toggleReaderTools(force) {
+  const toolbar = document.querySelector(".reader-toolbar");
+  const button = document.querySelector("[data-tools-toggle]");
+  if (!toolbar || !button) return;
+  const shouldOpen = force ?? !toolbar.classList.contains("is-open");
+  toolbar.classList.toggle("is-open", shouldOpen);
+  button.setAttribute("aria-expanded", String(shouldOpen));
+}
+
+function closeReaderToolsOnMobile() {
+  if (window.matchMedia("(max-width: 760px)").matches) {
+    toggleReaderTools(false);
+  }
 }
 
 function renderInfo() {
@@ -314,6 +332,10 @@ function setupSwipe() {
 document.addEventListener("click", event => {
   const button = event.target.closest("button");
   if (!button) return;
+  if (button.dataset.toolsToggle !== undefined) {
+    toggleReaderTools();
+    return;
+  }
   if (button.dataset.route) navigate(button.dataset.route);
   if (button.dataset.readStart !== undefined) navigate("read", { index: currentChapter });
   if (button.dataset.searchQuery) sessionStorage.setItem(STORAGE.pendingSearch, button.dataset.searchQuery);
@@ -327,6 +349,15 @@ document.addEventListener("input", event => {
   if (event.target.dataset.pref) {
     prefs[event.target.dataset.pref] = event.target.value;
     applyPrefs();
+    closeReaderToolsOnMobile();
+  }
+});
+
+document.addEventListener("change", event => {
+  if (event.target.dataset.pref) {
+    prefs[event.target.dataset.pref] = event.target.value;
+    applyPrefs();
+    closeReaderToolsOnMobile();
   }
 });
 

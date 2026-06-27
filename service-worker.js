@@ -1,4 +1,4 @@
-const CACHE_NAME = "fornace-reader-v3";
+const CACHE_NAME = "fornace-reader-v4";
 const CHAPTERS = Array.from({ length: 39 }, (_, index) => `data/chapter-${index + 1}.json`);
 const CORE = [
   "./",
