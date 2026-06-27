@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>La fornace di nonno Francesco - Pietro Falsetti</title>
+    <meta name="description" content="Leggi online La fornace di nonno Francesco, racconto di Pietro Falsetti." />
+    <meta name="theme-color" content="#f8f1e3" />
+    <meta property="og:type" content="book" />
+    <meta property="og:title" content="La fornace di nonno Francesco" />
+    <meta property="og:description" content="Una PWA elegante per leggere online il libro di Pietro Falsetti." />
+    <meta property="og:image" content="assets/cover.jpeg" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.svg" />
+    <style>
+      .hidden { display: none !important; }
+      body { margin: 0; background: #fbf6ea; color: #241b14; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      main { min-height: 70vh; }
+    </style>
+    <link rel="stylesheet" href="src/styles.css?v=4" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Vai al contenuto</a>
+    <div class="progress-shell" aria-hidden="true"><div id="progressBar"></div></div>
+    <header class="topbar" aria-label="Navigazione principale">
+      <button class="brand" type="button" data-route="home" aria-label="Torna alla copertina">
+        <span>La fornace di nonno Francesco</span>
+      </button>
+      <nav>
+        <button type="button" data-route="toc">Indice</button>
+        <button type="button" data-route="info">Informazioni</button>
+        <button type="button" id="themeToggle" aria-label="Cambia modalità di lettura">Scuro</button>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1"></main>
+
+    <footer class="footer">
+      <span>La fornace di nonno Francesco</span>
+      <span>Pietro Falsetti</span>
+      <span id="footerYear">2026</span>
+    </footer>
+
+    <div class="toast hidden" id="resumePrompt" role="dialog" aria-modal="true" aria-labelledby="resumeTitle">
+      <div>
+        <strong id="resumeTitle">Vuoi riprendere la lettura dall’ultima posizione?</strong>
+        <p id="resumeDetail"></p>
+      </div>
+      <div class="toast-actions">
+        <button type="button" id="resumeYes">Riprendi</button>
+        <button type="button" id="resumeNo">No</button>
+      </div>
+    </div>
+
+    <script src="data/app-data.js?v=1"></script>
+    <script src="src/app.js?v=5"></script>
+  </body>
+</html>

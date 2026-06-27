@@ -1,0 +1,353 @@
+[
+  {
+    "id": "chapter-1",
+    "index": 0,
+    "number": "Capitolo 1",
+    "title": "La fornace di nonno Francesco",
+    "wordCount": 391,
+    "startPercent": 0.0,
+    "endPercent": 1.56
+  },
+  {
+    "id": "chapter-2",
+    "index": 1,
+    "number": "Capitolo 2",
+    "title": "Il terreno cede sotto la pioggia",
+    "wordCount": 618,
+    "startPercent": 1.56,
+    "endPercent": 4.03
+  },
+  {
+    "id": "chapter-3",
+    "index": 2,
+    "number": "Capitolo 3",
+    "title": "Tutte le sere in chiesa",
+    "wordCount": 487,
+    "startPercent": 4.03,
+    "endPercent": 5.97
+  },
+  {
+    "id": "chapter-4",
+    "index": 3,
+    "number": "Capitolo 4",
+    "title": "Inizia la produzione",
+    "wordCount": 539,
+    "startPercent": 5.97,
+    "endPercent": 8.12
+  },
+  {
+    "id": "chapter-5",
+    "index": 4,
+    "number": "Capitolo 5",
+    "title": "Due orfani, Michele e Raffaele",
+    "wordCount": 807,
+    "startPercent": 8.12,
+    "endPercent": 11.34
+  },
+  {
+    "id": "chapter-6",
+    "index": 5,
+    "number": "Capitolo 6",
+    "title": "I mattoni della passione",
+    "wordCount": 436,
+    "startPercent": 11.34,
+    "endPercent": 13.08
+  },
+  {
+    "id": "chapter-7",
+    "index": 6,
+    "number": "Capitolo 7",
+    "title": "Nonno Francesco",
+    "wordCount": 297,
+    "startPercent": 13.08,
+    "endPercent": 14.27
+  },
+  {
+    "id": "chapter-8",
+    "index": 7,
+    "number": "Capitolo 8",
+    "title": "Mariagrazia",
+    "wordCount": 469,
+    "startPercent": 14.27,
+    "endPercent": 16.14
+  },
+  {
+    "id": "chapter-9",
+    "index": 8,
+    "number": "Capitolo 9",
+    "title": "La nuova moglie di Vincenzo",
+    "wordCount": 784,
+    "startPercent": 16.14,
+    "endPercent": 19.26
+  },
+  {
+    "id": "chapter-10",
+    "index": 9,
+    "number": "Capitolo 10",
+    "title": "La farmacia di donna Patrizia",
+    "wordCount": 549,
+    "startPercent": 19.26,
+    "endPercent": 21.46
+  },
+  {
+    "id": "chapter-11",
+    "index": 10,
+    "number": "Capitolo 11",
+    "title": "Il medico del paese",
+    "wordCount": 695,
+    "startPercent": 21.46,
+    "endPercent": 24.23
+  },
+  {
+    "id": "chapter-12",
+    "index": 11,
+    "number": "Capitolo 12",
+    "title": "La pipa di nonno Francesco",
+    "wordCount": 355,
+    "startPercent": 24.23,
+    "endPercent": 25.65
+  },
+  {
+    "id": "chapter-13",
+    "index": 12,
+    "number": "Capitolo 13",
+    "title": "Nonna Marta",
+    "wordCount": 503,
+    "startPercent": 25.65,
+    "endPercent": 27.65
+  },
+  {
+    "id": "chapter-14",
+    "index": 13,
+    "number": "Capitolo 14",
+    "title": "Mastro Filippo",
+    "wordCount": 589,
+    "startPercent": 27.65,
+    "endPercent": 30.0
+  },
+  {
+    "id": "chapter-15",
+    "index": 14,
+    "number": "Capitolo 15",
+    "title": "Vincenzo parte per l’Argentina",
+    "wordCount": 242,
+    "startPercent": 30.0,
+    "endPercent": 30.97
+  },
+  {
+    "id": "chapter-16",
+    "index": 15,
+    "number": "Capitolo 16",
+    "title": "La festa di san Rocco",
+    "wordCount": 578,
+    "startPercent": 30.97,
+    "endPercent": 33.27
+  },
+  {
+    "id": "chapter-17",
+    "index": 16,
+    "number": "Capitolo 17",
+    "title": "Anche Michele e Raffaele vanno in America",
+    "wordCount": 530,
+    "startPercent": 33.27,
+    "endPercent": 35.39
+  },
+  {
+    "id": "chapter-18",
+    "index": 17,
+    "number": "Capitolo 18",
+    "title": "Zia Tommasa",
+    "wordCount": 582,
+    "startPercent": 35.39,
+    "endPercent": 37.71
+  },
+  {
+    "id": "chapter-19",
+    "index": 18,
+    "number": "Capitolo 19",
+    "title": "Ritorno a casa",
+    "wordCount": 326,
+    "startPercent": 37.71,
+    "endPercent": 39.01
+  },
+  {
+    "id": "chapter-20",
+    "index": 19,
+    "number": "Capitolo 20",
+    "title": "Il ristorante Da zia Tommasa. Specialità calabresi",
+    "wordCount": 407,
+    "startPercent": 39.01,
+    "endPercent": 40.64
+  },
+  {
+    "id": "chapter-21",
+    "index": 20,
+    "number": "Capitolo 21",
+    "title": "Michele e Raffaele si sposano",
+    "wordCount": 510,
+    "startPercent": 40.64,
+    "endPercent": 42.67
+  },
+  {
+    "id": "chapter-22",
+    "index": 21,
+    "number": "Capitolo 22",
+    "title": "Il sogno di Michele",
+    "wordCount": 688,
+    "startPercent": 42.67,
+    "endPercent": 45.42
+  },
+  {
+    "id": "chapter-23",
+    "index": 22,
+    "number": "Capitolo 23",
+    "title": "Vincita al lotto",
+    "wordCount": 408,
+    "startPercent": 45.42,
+    "endPercent": 47.05
+  },
+  {
+    "id": "chapter-24",
+    "index": 23,
+    "number": "Capitolo 24",
+    "title": "Vincenzo ancora al lavoro della fornace",
+    "wordCount": 487,
+    "startPercent": 47.05,
+    "endPercent": 48.99
+  },
+  {
+    "id": "chapter-25",
+    "index": 24,
+    "number": "Capitolo 25",
+    "title": "Ritorno in Italia con l’aereo",
+    "wordCount": 781,
+    "startPercent": 48.99,
+    "endPercent": 52.1
+  },
+  {
+    "id": "chapter-26",
+    "index": 25,
+    "number": "Capitolo 26",
+    "title": "Il postino del paese",
+    "wordCount": 1127,
+    "startPercent": 52.1,
+    "endPercent": 56.6
+  },
+  {
+    "id": "chapter-27",
+    "index": 26,
+    "number": "Capitolo 27",
+    "title": "A Roma",
+    "wordCount": 970,
+    "startPercent": 56.6,
+    "endPercent": 60.47
+  },
+  {
+    "id": "chapter-28",
+    "index": 27,
+    "number": "Capitolo 28",
+    "title": "In visita dal Papa",
+    "wordCount": 400,
+    "startPercent": 60.47,
+    "endPercent": 62.07
+  },
+  {
+    "id": "chapter-29",
+    "index": 28,
+    "number": "Capitolo 29",
+    "title": "Il treno del Sud",
+    "wordCount": 2372,
+    "startPercent": 62.07,
+    "endPercent": 71.53
+  },
+  {
+    "id": "chapter-30",
+    "index": 29,
+    "number": "Capitolo 30",
+    "title": "Salita al paese",
+    "wordCount": 499,
+    "startPercent": 71.53,
+    "endPercent": 73.52
+  },
+  {
+    "id": "chapter-31",
+    "index": 30,
+    "number": "Capitolo 31",
+    "title": "Tutto è cambiato",
+    "wordCount": 337,
+    "startPercent": 73.52,
+    "endPercent": 74.87
+  },
+  {
+    "id": "chapter-32",
+    "index": 31,
+    "number": "Capitolo 32",
+    "title": "La casa con l’incannicciata",
+    "wordCount": 1382,
+    "startPercent": 74.87,
+    "endPercent": 80.38
+  },
+  {
+    "id": "chapter-33",
+    "index": 32,
+    "number": "Capitolo 33",
+    "title": "Ospiti dai parenti",
+    "wordCount": 414,
+    "startPercent": 80.38,
+    "endPercent": 82.04
+  },
+  {
+    "id": "chapter-34",
+    "index": 33,
+    "number": "Capitolo 34",
+    "title": "Visita del paese",
+    "wordCount": 499,
+    "startPercent": 82.04,
+    "endPercent": 84.03
+  },
+  {
+    "id": "chapter-35",
+    "index": 34,
+    "number": "Capitolo 35",
+    "title": "Ritorno alla vecchia fornace",
+    "wordCount": 1161,
+    "startPercent": 84.03,
+    "endPercent": 88.66
+  },
+  {
+    "id": "chapter-36",
+    "index": 35,
+    "number": "Capitolo 36",
+    "title": "Il pranzo di nonna Marta per i nipoti",
+    "wordCount": 749,
+    "startPercent": 88.66,
+    "endPercent": 91.65
+  },
+  {
+    "id": "chapter-37",
+    "index": 36,
+    "number": "Capitolo 37",
+    "title": "Festa di san Giuseppe",
+    "wordCount": 553,
+    "startPercent": 91.65,
+    "endPercent": 93.85
+  },
+  {
+    "id": "chapter-38",
+    "index": 37,
+    "number": "Capitolo 38",
+    "title": "All’Annunziata",
+    "wordCount": 876,
+    "startPercent": 93.85,
+    "endPercent": 97.35
+  },
+  {
+    "id": "chapter-39",
+    "index": 38,
+    "number": "Capitolo 39",
+    "title": "Addio alla vecchia fornace",
+    "wordCount": 664,
+    "startPercent": 97.35,
+    "endPercent": 100.0
+  }
+]

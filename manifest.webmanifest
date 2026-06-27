@@ -1,0 +1,20 @@
+{
+  "name": "La fornace di nonno Francesco",
+  "short_name": "La fornace",
+  "description": "PWA di lettura online del libro La fornace di nonno Francesco di Pietro Falsetti.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf6ea",
+  "theme_color": "#f8f1e3",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
